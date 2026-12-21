@@ -1,43 +1,49 @@
+# HireSense — Resume analysis
+
+A browser-based resume analysis tool and companion FastAPI/Next.js application. Its scores reflect documented matching heuristics, not validated hiring outcomes.
+
+[Open the demo](https://xi3ju.github.io/hiresense/) · [Analysis engine](analysis-core.js) · [Backend](backend/) · [Frontend](frontend/) · [Architecture and roadmap](docs/)
+
 <div align="center">
 
-<img src="assets/banner.png" width="100%" alt="HireSense Ã¢ÂÂ AI Resume Analyzer"/>
+<img src="assets/banner.png" width="100%" alt="HireSense — AI Resume Analyzer"/>
 
-[![Live Website](https://img.shields.io/badge/Live_Website-Try_it_now-2563EB?style=for-the-badge)](https://xi3ju.github.io/hiresense/)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![License: MIT](https://img.shields.io/badge/License-MIT-2563EB?style=for-the-badge)
+[![Live Website](https://img.shields.io/badge/Live_Website-Try_it_now-2563EB?style=flat-square)](https://xi3ju.github.io/hiresense/)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-2563EB?style=flat-square)
 
-**Upload a resume and get a real, explainable analysis Ã¢ÂÂ skill match score, ATS score, salary estimate, and the jobs you can apply for, ranked by match %.**
+**Upload a resume and get an explainable, heuristic analysis — skill match score, ATS score, salary estimate, and the jobs you can apply for, ranked by match %.**
 
 </div>
 
 ---
 
-> The live website (`index.html`) runs entirely in your browser Ã¢ÂÂ no server, no uploads. The `backend/` + `frontend/` folders are the full-stack version of the same product (FastAPI + Next.js + PostgreSQL/SQLite).
+> The live website (`index.html`) runs entirely in your browser — no server, no uploads. The `backend/` + `frontend/` folders are the full-stack version of the same product (FastAPI + Next.js + PostgreSQL/SQLite).
 
-## Ã°ÂÂÂ Live website
+## Live website
 
-Open https://xi3ju.github.io/hiresense/ Ã¢ÂÂ upload a PDF or DOCX resume (or paste the text) and see your results. No account needed; history is saved in your browser only.
+Open https://xi3ju.github.io/hiresense/ — upload a PDF or DOCX resume (or paste the text) and see your results. No account needed; history is saved in your browser only.
 
-- **Resume analysis** Ã¢ÂÂ skill match score, matched vs. missing skills, skill-by-category breakdown
-- **Jobs you can apply for** Ã¢ÂÂ 32 tech + non-tech roles ranked by match %, required skills shown as have vs. missing, best match highlighted. No job description needed.
-- **Job description matching** Ã¢ÂÂ paste any job description (optional) for a match score and semantic similarity
-- **ATS score** Ã¢ÂÂ 0Ã¢ÂÂ100 with a 13-point breakdown and fixes
-- **Salary estimate** Ã¢ÂÂ rough India-market range per role, labelled as an estimate
-- **Experience level** Ã¢ÂÂ Fresher / Junior / Mid-level / Senior, detected from the resume
-- **Skill-gap learning plan** Ã¢ÂÂ steps and free resource links for missing skills
-- **Job links** Ã¢ÂÂ real LinkedIn / Indeed / Naukri searches per role, Chennai / Bangalore / Remote filters
-- **Resume builder** Ã¢ÂÂ auto-fixes headings, bullets and duplicates, download an improved PDF
-- **Compare** Ã¢ÂÂ score two resumes side by side
-- **Dashboard** Ã¢ÂÂ analysis history, saved/shortlisted jobs, PDF/CSV reports
+- **Resume analysis** — skill match score, matched vs. missing skills, skill-by-category breakdown
+- **Jobs you can apply for** — 32 tech + non-tech roles ranked by match %, required skills shown as have vs. missing, best match highlighted. No job description needed.
+- **Job description matching** — paste any job description (optional) for a match score and semantic similarity
+- **ATS score** — 0–100 with a 13-point breakdown and fixes
+- **Salary estimate** — rough India-market range per role, labelled as an estimate
+- **Experience level** — Fresher / Junior / Mid-level / Senior, detected from the resume
+- **Skill-gap learning plan** — steps and free resource links for missing skills
+- **Job links** — real LinkedIn / Indeed / Naukri searches per role, Chennai / Bangalore / Remote filters
+- **Resume builder** — auto-fixes headings, bullets and duplicates, download an improved PDF
+- **Compare** — score two resumes side by side
+- **Dashboard** — analysis history, saved/shortlisted jobs, PDF/CSV reports
 ## Which version to use
 
 - **For a quick analysis:** use the **live website** (`index.html`) — it runs entirely in your browser, with no server and no uploads.
 - **For login, history and the API:** use the **full-stack version** — the `backend/` + `frontend/` folders (FastAPI + Next.js).
 
 
-**Coverage:** 199 skills across 18 categories, 32 roles Ã¢ÂÂ Data Scientist, Machine Learning Engineer, AI Engineer, Data Analyst, Backend / Frontend / Full Stack Developer, DevOps, Cloud, Cybersecurity, UI/UX Designer, Digital Marketing, Content Writer, HR / Recruiter, Accountant, Sales, Customer Support, Business Analyst, Operations, Logistics, Teacher / Trainer, Nurse / Healthcare, Event Manager, and more.
+**Coverage:** 199 skills across 18 categories, 32 roles — Data Scientist, Machine Learning Engineer, AI Engineer, Data Analyst, Backend / Frontend / Full Stack Developer, DevOps, Cloud, Cybersecurity, UI/UX Designer, Digital Marketing, Content Writer, HR / Recruiter, Accountant, Sales, Customer Support, Business Analyst, Operations, Logistics, Teacher / Trainer, Nurse / Healthcare, Event Manager, and more.
 
 > Note: the live website covers 199 skills; the backend taxonomy in `backend/` covers about 100 core skills with aliases. Both rank the same 32 roles.
 
@@ -50,14 +56,14 @@ Open https://xi3ju.github.io/hiresense/ Ã¢ÂÂ upload a PDF or DOCX resume
 
 ---
 
-## Ã°ÂÂÂ Ã¯Â¸Â Full-stack version
+## Full-stack version
 
 A full-stack project using **Python + FastAPI + Next.js + PostgreSQL (SQLite fallback)**.
 
 ### Features
 
 - PDF and DOCX text extraction (file-signature validation, 5 MB limit)
-- ~100-skill taxonomy with aliases and categories (Languages, Data & AI, Web, Cloud & DevOps, Security, Testing, Ã¢ÂÂ¦)
+- ~100-skill taxonomy with aliases and categories (Languages, Data & AI, Web, Cloud & DevOps, Security, Testing, …)
 - Matched and missing skills, explainable skill-coverage score
 - Semantic similarity: TF-IDF cosine by default; optional sentence-transformers embeddings (`HIRESENSE_SEMANTIC_MODEL=1`)
 - Recommendations for missing skills, grounded in the job description, with real free resources
@@ -67,15 +73,15 @@ A full-stack project using **Python + FastAPI + Next.js + PostgreSQL (SQLite fal
 - PDF and CSV report downloads: `GET /api/analysis/{id}/report.pdf` / `.csv`
 - Next.js frontend: upload + results with charts, login/register, dashboard with history, detail pages, dark/light theme
 - Rate limiting (10 uploads/minute per IP by default), no resume text stored or logged
-- Pytest suite (16 tests Ã¢ÂÂ all passing)
+- Pytest suite (16 tests reported by the project)
 
 ### Requirements
 
-- Python 3.11+ (tested on Python 3.12; on Windows, Python 3.13/3.15 works Ã¢ÂÂ create the venv with your Python)
+- Python 3.11+ (tested on Python 3.12; on Windows, Python 3.13/3.15 works — create the venv with your Python)
 - Node.js 20+, npm
 - PostgreSQL only if you want it (or Docker Desktop); SQLite works with zero setup
 
-### Quick start Ã¢ÂÂ Windows (PowerShell)
+### Quick start — Windows (PowerShell)
 
 **Backend**
 ```powershell
@@ -87,7 +93,7 @@ Copy-Item .env.example .env
 # Optional: edit .env to set a long random SECRET_KEY and a DATABASE_URL for Postgres
 uvicorn app.main:app --reload
 ```
-API: http://localhost:8000 Ã¢ÂÂ Docs: http://localhost:8000/docs Ã¢ÂÂ Health: http://localhost:8000/api/health
+API: http://localhost:8000 — Docs: http://localhost:8000/docs — Health: http://localhost:8000/api/health
 
 **Frontend** (second terminal)
 ```powershell
@@ -98,9 +104,9 @@ npm run dev
 ```
 Frontend: http://localhost:3000
 
-**Try it:** open the frontend, sign up (optional Ã¢ÂÂ anonymous analysis works too), choose a PDF/DOCX resume, paste a job description, and click **Analyze resume**.
+**Try it:** open the frontend, sign up (optional — anonymous analysis works too), choose a PDF/DOCX resume, paste a job description, and click **Analyze resume**.
 
-### Quick start Ã¢ÂÂ Docker
+### Quick start — Docker
 
 ```bash
 docker compose up --build
@@ -111,10 +117,10 @@ Backend on :8000, frontend on :3000, Postgres on :5432. Change the placeholder p
 
 | Method | Endpoint | Auth | Description |
 |---|---|---|---|
-| GET | `/api/health` | Ã¢ÂÂ | Health check |
-| POST | `/api/analyze-upload` | optional | multipart: `file` (PDF/DOCX Ã¢ÂÂ¤ 5 MB), `job_description`, `job_title` |
-| POST | `/api/auth/register` | Ã¢ÂÂ | `{name, email, password}` Ã¢ÂÂ JWT |
-| POST | `/api/auth/login` | Ã¢ÂÂ | `{email, password}` Ã¢ÂÂ JWT |
+| GET | `/api/health` | — | Health check |
+| POST | `/api/analyze-upload` | optional | multipart: `file` (PDF/DOCX ≤ 5 MB), `job_description`, `job_title` |
+| POST | `/api/auth/register` | — | `{name, email, password}` → JWT |
+| POST | `/api/auth/login` | — | `{email, password}` → JWT |
 | GET | `/api/auth/me` | JWT | Current user |
 | GET | `/api/history` | JWT | Saved analyses |
 | GET | `/api/analysis/{id}` | JWT | One analysis |
@@ -124,7 +130,7 @@ Backend on :8000, frontend on :3000, Postgres on :5432. Change the placeholder p
 
 ### Scoring
 
-Skill coverage: `matched unique required skills / total unique required skills ÃÂ 100`. Semantic similarity is a separate TF-IDF (or embedding) document-similarity signal, shown alongside Ã¢ÂÂ it does not change the skill score. Neither measures seniority, quality, experience depth, or hiring suitability.
+Skill coverage: `matched unique required skills / total unique required skills × 100`. Semantic similarity is a separate TF-IDF (or embedding) document-similarity signal, shown alongside — it does not change the skill score. Neither measures seniority, quality, experience depth, or hiring suitability.
 
 > This is a development project, not a production-ready hiring or ATS system. The score is a keyword-based skill coverage metric, not a probability of getting hired. Review the privacy and security checklist before deploying with real resumes.
 
@@ -132,7 +138,7 @@ Skill coverage: `matched unique required skills / total unique required skills �
 
 ### Privacy
 
-- The live website runs entirely in your browser â no server, no uploads.
+- The live website runs entirely in your browser — no server, no uploads.
 - In the full-stack version, analysis works anonymously; history is saved only when you are logged in.
 - No resume text is stored or logged, and uploads are rate-limited to 10 per minute per IP by default.
 
@@ -140,34 +146,33 @@ Skill coverage: `matched unique required skills / total unique required skills �
 
 `cd backend` then `pytest -q`
 
-16 tests, all passing Ã¢ÂÂ API, auth, analysis, history and reports.
+16 tests reported by the project (not re-run for this documentation update) — API, auth, analysis, history and reports.
 
-## Ã°ÂÂÂ Project structure
+## Project structure
 
 ```text
 HireSense/
-Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ index.html          # live website (GitHub Pages) Ã¢ÂÂ standalone, runs in the browser
-Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ README.md
-Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ LICENSE             # MIT
-Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ .gitignore
-Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ docker-compose.yml  # db + backend + frontend
-Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ backend/            # FastAPI: api, core, models, services, tests
-Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ frontend/           # Next.js: upload, results, dashboard, login/register
-Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ docs/               # ARCHITECTURE.md, ROADMAP.md
+├── index.html          # live website (GitHub Pages) — standalone, runs in the browser
+├── README.md
+├── LICENSE             # MIT
+├── .gitignore
+├── docker-compose.yml  # db + backend + frontend
+├── backend/            # FastAPI: api, core, models, services, tests
+├── frontend/           # Next.js: upload, results, dashboard, login/register
+└── docs/               # ARCHITECTURE.md, ROADMAP.md
 ```
 
 ---
 
-## Ã°ÂÂÂ©Ã¢ÂÂÃ°ÂÂÂ» Author
+## Author
 
-Built by **Viju B** (xi3ju) Ã¢ÂÂ B.E. CSE, Sathyabama Institute of Science and Technology, Data Science & ML.
+Built by **Viju B** (xi3ju) — B.E. CSE, Sathyabama Institute of Science and Technology, Data Science & ML.
 
 ## License
 
-MIT Ã¢ÂÂ see [LICENSE](LICENSE).
+MIT — see [LICENSE](LICENSE).
 
 Live demo: https://xi3ju.github.io/hiresense/
-Made with Ã°ÂÂÂ by Viju B Ã¢ÂÂ try the live demo above!
 
 
 ## What the ATS score means
