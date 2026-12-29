@@ -2,13 +2,13 @@
 
 A browser-based resume analysis tool and companion FastAPI/Next.js application. Its scores reflect documented matching heuristics, not validated hiring outcomes.
 
-[Open the demo](https://xi3ju.github.io/hiresense/) · [Analysis engine](analysis-core.js) · [Backend](backend/) · [Frontend](frontend/) · [Architecture and roadmap](docs/)
+[Open the demo](https://vijuu03.github.io/hiresense/) · [Analysis engine](analysis-core.js) · [Backend](backend/) · [Frontend](frontend/) · [Architecture and roadmap](docs/)
 
 <div align="center">
 
 <img src="assets/banner.png" width="100%" alt="HireSense — AI Resume Analyzer"/>
 
-[![Live Website](https://img.shields.io/badge/Live_Website-Try_it_now-2563EB?style=flat-square)](https://xi3ju.github.io/hiresense/)
+[![Live Website](https://img.shields.io/badge/Live_Website-Try_it_now-2563EB?style=flat-square)](https://vijuu03.github.io/hiresense/)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
@@ -24,7 +24,7 @@ A browser-based resume analysis tool and companion FastAPI/Next.js application. 
 
 ## Live website
 
-Open https://xi3ju.github.io/hiresense/ — upload a PDF or DOCX resume (or paste the text) and see your results. No account needed; history is saved in your browser only.
+Open https://vijuu03.github.io/hiresense/ — upload a PDF or DOCX resume (or paste the text) and see your results. No account needed; history is saved in your browser only.
 
 - **Resume analysis** — skill match score, matched vs. missing skills, skill-by-category breakdown
 - **Jobs you can apply for** — 32 tech + non-tech roles ranked by match %, required skills shown as have vs. missing, best match highlighted. No job description needed.
@@ -166,13 +166,13 @@ HireSense/
 
 ## Author
 
-Built by **Viju B** (xi3ju) — B.E. CSE, Sathyabama Institute of Science and Technology, Data Science & ML.
+Built by **Viju B** (vijuu03) — B.E. CSE, Sathyabama Institute of Science and Technology, Data Science & ML.
 
 ## License
 
 MIT — see [LICENSE](LICENSE).
 
-Live demo: https://xi3ju.github.io/hiresense/
+Live demo: https://vijuu03.github.io/hiresense/
 
 
 ## What the ATS score means
